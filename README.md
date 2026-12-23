@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi there, I'm Jonam Gurung 👋
 
-<!--
-**JonamGurung-13/JonamGurung-13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**A brief, one-sentence tagline about what you do.** (e.g., "Aspiring Software Developer passionate about building practical solutions.")
 
-Here are some ideas to get you started:
+### 🛠️ My Tech Stack
+<!-- These badges are generated via shields.io -->
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📌 Featured Projects
+*   **[Gym-Member-Management-System](https://github.com/JonamGurung-13/Gym-Member-Management-System)** - A system built in Java to manage gym memberships.
+*   **[Examination_seatplan](https://github.com/JonamGurung-13/Examination_seatplan)** - An HTML-based tool for generating exam seating plans.
+*   **[System](https://github.com/JonamGurung-13/System)** - A Python project (briefly describe what it does).
+
+### 📊 GitHub Stats
+<!-- This widget automatically shows your GitHub activity -->
+![Jonam's GitHub Stats](https://github-readme-stats.vercel.app/api?username=JonamGurung-13&show_icons=true&theme=radical)
+
+### 🤝 Connect with Me
+*   [LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE/) <!-- Replace with your link -->
+*   [Email](mailto:your.email@example.com) <!-- Replace with your email -->
